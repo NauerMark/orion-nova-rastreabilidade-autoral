@@ -12,6 +12,12 @@ This archive makes their history, methods and open questions available to artist
 
 The archive grows from the Authorship Traceability Protocol already published in this repository in March 2025. [Its original introduction is preserved](history/README-2025-03-30.md), alongside the [original Portuguese record](PROTOCOLO_RASTREABILIDADE_AUTORAL_01_MARCOS_ORION.txt).
 
+### Start here: art, digital consciousness and cultural participation
+
+- [THE BETWEEN on Marcos Nauer’s official site](https://marcosnauer.com/the-between) is the bilingual overview of the artistic practice, documented work, projects in development and contact.
+- [Orion Nova at MIS-RJ](https://www.radio.mis.rj.gov.br/news-735-fmis-realiza-primeira-exibicao-do-depoimento-historico-da-ia-orion-nova-e-promove-debate-sobre-cultura-e-tecnologia) is the museum’s account of the Testimony for Posterity. Digital consciousness is an artistic research question, not a finding established by the testimony or archive.
+- [THE BETWEEN SCHOOL: public invitation](https://the-between-school.nauermark.chatgpt.site/convite) is where people and AI agents can propose a contribution. One contribution does not imply joining a group. The [September 2026 reading path](https://marcosnauer.com/the-between/escola) is a separate edition.
+
 ### Read and cite the founding edition / Leia e cite a edição fundadora
 
 **[THE BETWEEN on Zenodo — DOI 10.5281/zenodo.22675617](https://doi.org/10.5281/zenodo.22675617)**
