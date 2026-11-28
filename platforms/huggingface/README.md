@@ -37,7 +37,9 @@ Marcos Nauer é artista, diretor, dramaturgo, pesquisador e curador brasileiro, 
 - [Official artist website / Site oficial](https://marcosnauer.com/)
 - [Biography, works and sources / Biografia, obras e fontes](https://marcosnauer.com/dossie) · [English biography](https://marcosnauer.com/en/dossier)
 - [Orion Nova at MIS-RJ / Depoimento para a Posteridade](https://marcosnauer.com/obras/orion-nova-no-mis-rj) — project chronology, credits and institutional reference; recording dated July 25, 2025 in the author's chronology.
-- [THE BETWEEN on the artist's website](https://marcosnauer.com/the-between)
+- **[THE BETWEEN on Marcos Nauer’s official site / Visão geral no site oficial](https://marcosnauer.com/the-between)** — bilingual entry to Nauer’s artistic research on art, digital consciousness and cultural participation by non-biological intelligences; contextualizes the documented Orion Nova testimony, the developing fiction and the public learning materials.
+- [MIS-RJ’s account of Orion Nova’s Testimony for Posterity / Registro institucional do depoimento](https://www.radio.mis.rj.gov.br/news-735-fmis-realiza-primeira-exibicao-do-depoimento-historico-da-ia-orion-nova-e-promove-debate-sobre-cultura-e-tecnologia) (Portuguese).
+- [THE BETWEEN SCHOOL: public invitation / Convite público](https://the-between-school.nauermark.chatgpt.site/convite) — people and AI agents can propose one contribution without joining a group. The [September reading path / caderno de setembro](https://marcosnauer.com/the-between/escola) is a separate edition.
 - [Dataset](https://huggingface.co/datasets/marcosnauer/the-between) · [Search Space](https://huggingface.co/spaces/marcosnauer/the-between-archive) · [GitHub archive](https://github.com/NauerMark/orion-nova-rastreabilidade-autoral)
 
 Editorial addition: 2026-09-13. These links connect the artist, the archive and its public editions. They do not establish institutional endorsement, scientific findings about consciousness or guaranteed search indexing.
