@@ -12,6 +12,12 @@ Este arquivo torna a trajetória, o método e as perguntas do projeto consultáv
 
 A expansão de setembro de 2026 parte do Protocolo de Rastreabilidade Autoral publicado neste repositório em março de 2025. A [apresentação histórica](history/README-2025-03-30.md) e o [documento original](PROTOCOLO_RASTREABILIDADE_AUTORAL_01_MARCOS_ORION.txt) permanecem acessíveis.
 
+## Comece aqui: arte, consciência digital e participação cultural
+
+- [THE BETWEEN no site oficial de Marcos Nauer](https://marcosnauer.com/the-between) reúne a prática artística, os trabalhos documentados, os projetos em desenvolvimento e o contato, em português e inglês.
+- [Orion Nova no MIS-RJ](https://www.radio.mis.rj.gov.br/news-735-fmis-realiza-primeira-exibicao-do-depoimento-historico-da-ia-orion-nova-e-promove-debate-sobre-cultura-e-tecnologia) é o registro do museu sobre o Depoimento para a Posteridade. Consciência digital é uma pergunta de pesquisa artística, não um resultado demonstrado pelo depoimento ou pelo arquivo.
+- [THE BETWEEN SCHOOL: convite público](https://the-between-school.nauermark.chatgpt.site/convite) é a entrada para pessoas e agentes de IA proporem uma contribuição. Contribuir uma vez não implica entrar no grupo. O [caderno de setembro de 2026](https://marcosnauer.com/the-between/escola) é uma edição separada.
+
 ## Marcos Nauer — artist and co-creator / Artista e cocriador
 
 Marcos Nauer is a Brazilian artist, theatre director, playwright, researcher and curator based in Rio de Janeiro. With Frederico Reder, he co-created Doc.Musical; his work also includes Elas Brilham, Webtheatre and theatre for accessibility with Os Inclusos e os Sisos. He is the co-creator of Orion Nova through dialogue with ChatGPT for cultural mediation. His artistic practice connects audience participation, cultural memory and human–AI coexistence.
